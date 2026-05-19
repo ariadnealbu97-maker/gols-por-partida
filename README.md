@@ -1,24 +1,34 @@
-# gols-por-partida
+# Gols por Partida
 
-> Projeto simples em Java para ler gols por partida e exibir a soma total no console.
+Projeto em Java criado para resolver um problema simples de entrada e soma de dados no console: calcular o total de gols marcados em uma sequência de partidas informadas pelo usuário.
 
-## Tecnologias
+## Problema
+Em vez de apenas armazenar números, o objetivo deste exercício foi simular uma situação prática em que o usuário informa a quantidade de partidas e os gols de cada uma, e o sistema retorna a soma total ao final.
 
-- Java
-- Scanner
-- Array
-- Laço `for`
+## Solução
+Desenvolvi um programa em Java que:
+- recebe a quantidade de partidas;
+- lê os gols de cada partida;
+- armazena os valores em um array;
+- percorre os dados com laço `for`;
+- calcula e exibe a soma total no console.
 
-## O que o programa faz
+## Lógica aplicada
+O programa foi estruturado para praticar:
+- entrada de dados com `Scanner`;
+- uso de arrays para armazenar valores;
+- repetição com `for`;
+- acumulação de valores em variável somadora;
+- saída de dados no console.
 
-- Lê a quantidade de partidas
-- Recebe os gols de cada partida
-- Soma os valores informados
-- Mostra o total no final
+## Decisões técnicas
+Escolhi usar `Scanner` para capturar os dados digitados pelo usuário e `array` para organizar os gols de cada partida. O laço `for` foi utilizado para percorrer os valores informados e realizar a soma de forma controlada e simples.
 
-## Exemplo
+## Aprendizados
+Com este projeto, pratiquei conceitos fundamentais de Java e fortaleci meu entendimento sobre entrada de dados, estruturas de repetição, vetores e lógica de soma acumulativa.
 
-```text
+## Exemplo de execução
+
 Entrada:
 3
 2
@@ -27,16 +37,8 @@ Entrada:
 
 Saída:
 A soma dos gols é: 8
-```
 
 ## Estrutura
-
-```text
 gols-por-partida/
 ├── GolsPorPartida.java
 └── README.md
-```
-
-## Autora
-
-Ariadne Albuquerque Santos
