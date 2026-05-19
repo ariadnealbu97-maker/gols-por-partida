@@ -1,9 +1,9 @@
 # Gols por Partida
 
-Projeto em Java criado para resolver um problema simples de entrada e soma de dados no console: calcular o total de gols marcados em uma sequência de partidas informadas pelo usuário.
+Projeto em Java criado para praticar entrada de dados, arrays e estruturas de repetição a partir de um cenário simples de soma de gols por partida.
 
 ## Problema
-Em vez de apenas armazenar números, o objetivo deste exercício foi simular uma situação prática em que o usuário informa a quantidade de partidas e os gols de cada uma, e o sistema retorna a soma total ao final.
+O objetivo deste exercício foi simular uma situação em que o usuário informa a quantidade de partidas e os gols de cada uma, e o sistema retorna a soma total ao final.
 
 ## Solução
 Desenvolvi um programa em Java que:
@@ -22,23 +22,35 @@ O programa foi estruturado para praticar:
 - saída de dados no console.
 
 ## Decisões técnicas
-Escolhi usar `Scanner` para capturar os dados digitados pelo usuário e `array` para organizar os gols de cada partida. O laço `for` foi utilizado para percorrer os valores informados e realizar a soma de forma controlada e simples.
+Escolhi usar `Scanner` para capturar os dados digitados pelo usuário e `array` para organizar os gols de cada partida. O laço `for` foi utilizado para percorrer os valores informados e realizar a soma de forma simples e objetiva.
 
 ## Aprendizados
-Com este projeto, pratiquei conceitos fundamentais de Java e fortaleci meu entendimento sobre entrada de dados, estruturas de repetição, vetores e lógica de soma acumulativa.
+Com este projeto, pratiquei conceitos fundamentais de Java e fortalecei meu entendimento sobre entrada de dados, estruturas de repetição, vetores e lógica de soma acumulativa.
+
+## Tecnologias
+- Java
+- Scanner
+- Array
+- Laço `for`
 
 ## Exemplo de execução
 
-Entrada:
+**Entrada:**
+```text
 3
 2
 4
 2
+```
 
-Saída:
+**Saída:**
+```text
 A soma dos gols é: 8
+```
 
 ## Estrutura
+```text
 gols-por-partida/
 ├── GolsPorPartida.java
 └── README.md
+```
